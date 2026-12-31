@@ -19,7 +19,7 @@ jobs:
       packages: write
     # Pinned to a commit: this job inherits every repo secret, so a moved
     # tag must not be able to change the code it runs. Dependabot bumps it.
-    uses: oxHive/pipelines/.github/workflows/rust-release.yml@50dc32fcdc6298928492b893b482b40135c1d367 # v2.10.1
+    uses: oxHive/pipelines/.github/workflows/rust-release.yml@ef0429fb9df1f6de5062b701dcb27e590fb587f1 # v2.11.2
     with:
       package-name: oxr
       binary-name: oxr
